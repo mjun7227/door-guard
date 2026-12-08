@@ -1,0 +1,6 @@
+src/door_guard
+src/pir_test
+*.o
+clips/
+logs/
+*.avi
