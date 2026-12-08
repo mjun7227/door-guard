@@ -1,0 +1,29 @@
+--- 2026-12-07 12:41:43 clip_20261207_124143.avi
+--- 2026-12-08 10:03:25 clip_20261208_100325.avi
+--- 2026-12-08 10:04:26 clip_20261208_100426.avi
+--- 2026-12-08 10:05:27 clip_20261208_100527.avi
+--- 2026-12-08 10:11:21 clip_20261208_101121.avi
+--- 2026-12-08 10:13:29 clip_20261208_101329.avi
+--- 2026-12-08 10:14:30 clip_20261208_101430.avi
+--- 2026-12-08 10:14:45 clip_20261208_101445.avi
+--- 2026-12-08 10:15:49 clip_20261208_101549.avi
+--- 2026-12-08 10:16:23 clip_20261208_101623.avi
+--- 2026-12-08 10:17:06 clip_20261208_101706.avi
+--- 2026-12-08 10:17:35 clip_20261208_101735.avi
+--- 2026-12-08 10:18:22 clip_20261208_101822.avi
+--- 2026-12-08 10:19:00 clip_20261208_101900.avi
+[avi @ 0x5599a0f1d0] Too large number of skipped frames 702298 > 60000
+[vost#0:0/copy @ 0x5599a0f840] Error submitting a packet to the muxer: Invalid argument
+    Last message repeated 1 times
+[out#0/avi @ 0x5599a0f100] Error muxing a packet
+[out#0/avi @ 0x5599a0f100] Task finished with error code: -22 (Invalid argument)
+[out#0/avi @ 0x5599a0f100] Terminating thread with return code -22 (Invalid argument)
+[avi @ 0x5599a0f1d0] Too large number of skipped frames 702298 > 60000
+--- 2026-12-08 10:20:01 clip_20261208_102001.avi
+--- 2026-12-08 10:20:26 clip_20261208_102026.avi
+--- 2026-12-08 10:21:21 clip_20261208_102121.avi
+--- 2026-12-08 10:21:40 clip_20261208_102140.avi
+--- 2026-12-08 10:22:07 clip_20261208_102207.avi
+--- 2026-12-08 10:23:26 clip_20261208_102326.avi
+--- 2026-12-08 10:25:46 clip_20261208_102546.avi
+--- 2026-12-08 10:27:15 clip_20261208_102715.avi
